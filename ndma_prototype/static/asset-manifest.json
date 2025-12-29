@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b5ed7d13.css",
+    "main.js": "/static/js/main.2c4b9acc.js",
+    "static/media/slider4.png": "/static/media/slider4.e281d6b14a85429ed77f.png",
+    "static/media/slider3.png": "/static/media/slider3.e7e715c56ff5e6b5ba11.png",
+    "static/media/slider2.png": "/static/media/slider2.535b753e5ae14077a3e3.png",
+    "static/media/slider1.png": "/static/media/slider1.ac7ac772cb3653e871c6.png",
+    "static/media/logo192.png": "/static/media/logo192.92d2248d6cdfde77e730.png",
+    "static/media/slider5.png": "/static/media/slider5.3f63643dced73443e0b0.png",
+    "static/media/training png.webp": "/static/media/training png.1a93f6d2c8957c81c0eb.webp",
+    "static/media/NDMA_logo.png": "/static/media/NDMA_logo.7828d68e5c75ee06436e.png",
+    "index.html": "/index.html",
+    "main.b5ed7d13.css.map": "/static/css/main.b5ed7d13.css.map",
+    "main.2c4b9acc.js.map": "/static/js/main.2c4b9acc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5ed7d13.css",
+    "static/js/main.2c4b9acc.js"
+  ]
+}

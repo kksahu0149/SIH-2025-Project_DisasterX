@@ -1,0 +1,17 @@
+# React
+node_modules/
+build/
+dist/
+
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Environment
+.env
+*.log
+
+# VSCode
+.vscode/

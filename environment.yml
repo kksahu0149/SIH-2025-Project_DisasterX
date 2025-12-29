@@ -1,0 +1,17 @@
+name: ndma_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - django
+  - djangorestframework
+  - psycopg2
+  - gdal
+  - tensorflow
+  - scikit-learn
+  - opencv
+  - pip
+  - pip:
+      - pillow
+      - python-dotenv
+      - django-cors-headers

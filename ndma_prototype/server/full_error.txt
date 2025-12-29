@@ -1,0 +1,35 @@
+﻿python : 2025-11-25 13:41:43.296121: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly 
+different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+At line:1 char:1
++ python manage.py migrate --traceback *>&1 | Out-File -FilePath full_e ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2025-11-25 13:4...ONEDNN_OPTS=0`.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2025-11-25 13:41:46.191096: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different 
+numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the 
+environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "C:\Users\Anil\Desktop\sihfinal\ndma_prototype\server\manage.py", line 22, in <module>
+    main()
+  File "C:\Users\Anil\Desktop\sihfinal\ndma_prototype\server\manage.py", line 18, in main
+    execute_from_command_line(sys.argv)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\__init__.py", line 442, in 
+execute_from_command_line
+    utility.execute()
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\__init__.py", line 436, in execute
+    self.fetch_command(subcommand).run_from_argv(self.argv)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\base.py", line 412, in run_from_argv
+    self.execute(*args, **cmd_options)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\base.py", line 458, in execute
+    output = self.handle(*args, **options)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\base.py", line 106, in wrapper
+    res = handle_func(*args, **kwargs)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\core\management\commands\migrate.py", line 120, in handle
+    executor.loader.check_consistent_history(connection)
+  File "C:\Users\Anil\miniconda3\envs\ndma_env\lib\site-packages\django\db\migrations\loader.py", line 327, in 
+check_consistent_history
+    raise InconsistentMigrationHistory(
+django.db.migrations.exceptions.InconsistentMigrationHistory: Migration admin.0001_initial is applied before its dependency 
+ndma_users.0001_initial on database 'default'.
